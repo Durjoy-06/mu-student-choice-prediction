@@ -1,0 +1,251 @@
+Record_ID,Data_Type,Gender,Academic_Background,SSC_GPA,HSC_GPA,Current_Location,Chose_Metropolitan_University,Department,Fee_Affordability,Tuition_Waiver,Faculty_Friendly,Teaching_Quality,Campus_Environment,Location_Influence,Transportation,Friends_Influence,Family_Recommendation,Exam_System,Recommend_University,Main_Reason,Choice_Category
+SYN_095,Synthetic_Augmented,Male,Science,4.89,4.9,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,4.0,3.0,4.0,5.0,3.0,3.0,Maybe,Low cost (fees),Financial
+REAL_007,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,5.0,4.0,4.0,5.0,4.0,3.0,3.0,5.0,4.0,3.0,Maybe,Low cost (fees),Financial
+SYN_050,Synthetic_Augmented,Female,Science,4.48,4.7,Sylhet,Yes,CSE,3.0,4.0,5.0,2.0,4.0,3.0,4.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+SYN_013,Synthetic_Augmented,Male,Science,4.57,4.69,Sylhet,Yes,CSE,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,5.0,3.0,Yes,Friendly faculty,Academic_Quality
+SYN_065,Synthetic_Augmented,Male,Science,4.16,3.3,Dhaka,Yes,CSE,5.0,4.0,3.0,3.0,3.0,4.0,4.0,1.0,1.0,1.0,Yes,Low cost (fees),Financial
+SYN_134,Synthetic_Augmented,Male,Science,4.86,5.0,Sylhet,Yes,CSE,3.0,1.0,1.0,1.0,1.0,5.0,4.0,1.0,1.0,1.0,No,Location,Location
+SYN_150,Synthetic_Augmented,Female,Arts,4.53,4.85,Other,Yes,English,5.0,4.0,2.0,4.0,1.0,1.0,2.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_137,Synthetic_Augmented,Male,Science,4.7,4.73,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Location,Location
+REAL_010,Original_Survey,Male,Science,4.5,4.83,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,5.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_057,Synthetic_Augmented,Male,Science,4.34,4.92,Sylhet,Yes,CSE,4.0,3.0,4.0,2.0,5.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_153,Synthetic_Augmented,Male,Science,4.71,5.0,Sylhet,Yes,CSE,2.0,1.0,2.0,2.0,1.0,3.0,3.0,1.0,1.0,1.0,No,Other,Other
+SYN_169,Synthetic_Augmented,Male,Science,4.97,4.86,Sylhet,Yes,CSE,2.0,2.0,3.0,2.0,2.0,2.0,3.0,1.0,1.0,1.0,No,Other,Other
+SYN_189,Synthetic_Augmented,Female,Science,5.0,4.82,Sylhet,Yes,EEE,4.0,4.0,3.0,3.0,2.0,3.0,5.0,4.0,3.0,1.0,Yes,Other,Other
+SYN_193,Synthetic_Augmented,Female,Science,4.94,4.96,Sylhet,Yes,Software Engineering,5.0,5.0,4.0,4.0,3.0,4.0,3.0,5.0,2.0,2.0,Yes,Friends influence,Social_Influence
+SYN_020,Synthetic_Augmented,Male,Science,3.93,5.0,Sylhet,Yes,CSE,1.0,2.0,2.0,1.0,3.0,4.0,4.0,5.0,4.0,4.0,Yes,Good environment,Campus_Environment
+SYN_177,Synthetic_Augmented,Female,Arts,4.67,4.57,Other,Yes,English,5.0,3.0,1.0,3.0,1.0,1.0,2.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_147,Synthetic_Augmented,Female,Science,4.87,5.0,Sylhet,Yes,CSE,2.0,2.0,3.0,2.0,1.0,3.0,2.0,1.0,1.0,2.0,No,Other,Other
+REAL_016,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,2.0,4.0,4.0,4.0,4.0,5.0,4.0,3.0,3.0,Yes,Location,Location
+SYN_130,Synthetic_Augmented,Male,Science,5.0,4.84,Sylhet,Yes,CSE,4.0,4.0,2.0,2.0,3.0,5.0,4.0,5.0,5.0,3.0,Yes,Location,Location
+REAL_025,Original_Survey,Female,Science,,4.96,Sylhet,Yes,Software Engineering,4.0,3.0,4.0,5.0,4.0,5.0,5.0,4.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_200,Synthetic_Augmented,Female,Science,5.0,4.95,Sylhet,Yes,Software Engineering,5.0,5.0,3.0,4.0,3.0,4.0,3.0,5.0,2.0,2.0,Yes,Friends influence,Social_Influence
+REAL_020,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,Software Engineering,5.0,5.0,4.0,4.0,3.0,4.0,3.0,5.0,2.0,2.0,Yes,Friends influence,Social_Influence
+SYN_067,Synthetic_Augmented,Female,Arts,5.0,4.98,Sylhet,Yes,CSE,4.0,4.0,3.0,2.0,3.0,2.0,4.0,3.0,4.0,1.0,Maybe,Low cost (fees),Financial
+SYN_021,Synthetic_Augmented,Female,Science,4.94,,Sylhet,Yes,Software Engineering,4.0,5.0,4.0,3.0,5.0,5.0,5.0,5.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_129,Synthetic_Augmented,Female,Commerce,4.83,4.84,Other,Yes,Law & Justice,3.0,4.0,2.0,4.0,1.0,2.0,2.0,4.0,5.0,3.0,No,Location,Location
+REAL_046,Original_Survey,Male,Science,4.22,3.42,Dhaka,Yes,CSE,5.0,4.0,3.0,3.0,4.0,4.0,4.0,1.0,1.0,1.0,Yes,Low cost (fees),Financial
+SYN_008,Synthetic_Augmented,Female,Science,5.0,4.96,Sylhet,Yes,Data Science,5.0,1.0,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,Yes,Easy exam system,Academic_Quality
+REAL_011,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,4.0,5.0,5.0,5.0,4.0,3.0,4.0,5.0,3.0,3.0,Maybe,Low cost (fees),Financial
+REAL_031,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5.0,1.0,1.0,No,Friends influence,Social_Influence
+SYN_073,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,1.0,2.0,1.0,1.0,1.0,2.0,3.0,1.0,1.0,No,Low cost (fees),Financial
+SYN_154,Synthetic_Augmented,Female,Science,4.97,5.0,Sylhet,Yes,EEE,4.0,5.0,3.0,3.0,3.0,3.0,4.0,5.0,4.0,1.0,Yes,Other,Other
+REAL_034,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,1.0,2.0,1.0,1.0,1.0,2.0,3.0,1.0,1.0,No,Low cost (fees),Financial
+SYN_094,Synthetic_Augmented,Male,Arts,5.0,5.0,Sylhet,Yes,Law & Justice,2.0,2.0,2.0,2.0,4.0,5.0,3.0,4.0,1.0,2.0,Yes,Low cost (fees),Financial
+SYN_172,Synthetic_Augmented,Male,Science,4.44,4.48,Sylhet,Yes,CSE,5.0,5.0,3.0,4.0,4.0,1.0,5.0,1.0,5.0,4.0,Maybe,Other,Other
+REAL_026,Original_Survey,Female,Science,5.0,,Sylhet,Yes,Software Engineering,4.0,5.0,4.0,3.0,5.0,4.0,5.0,5.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_064,Synthetic_Augmented,Male,Science,4.95,4.9,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,2.0,4.0,4.0,5.0,4.0,3.0,Yes,Low cost (fees),Financial
+REAL_019,Original_Survey,Female,Science,4.94,5.0,Sylhet,Yes,CSE,1.0,1.0,3.0,1.0,2.0,1.0,5.0,1.0,1.0,1.0,Maybe,Other,Other
+SYN_149,Synthetic_Augmented,Male,Science,4.55,4.19,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,4.0,3.0,4.0,3.0,4.0,3.0,Yes,Other,Other
+SYN_133,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,4.0,4.0,3.0,4.0,4.0,4.0,1.0,3.0,4.0,Yes,Location,Location
+SYN_112,Synthetic_Augmented,Male,Science,3.79,3.86,Sylhet,Yes,CSE,3.0,5.0,5.0,4.0,3.0,4.0,4.0,5.0,2.0,1.0,Maybe,Location,Location
+SYN_071,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,4.0,5.0,5.0,5.0,4.0,3.0,4.0,5.0,3.0,2.0,Maybe,Low cost (fees),Financial
+SYN_049,Synthetic_Augmented,Female,Science,4.69,5.0,Sylhet,Yes,CSE,4.0,3.0,4.0,5.0,3.0,4.0,4.0,2.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_061,Synthetic_Augmented,Female,Science,4.92,4.69,Sylhet,Yes,CSE,4.0,4.0,2.0,2.0,2.0,2.0,4.0,4.0,4.0,1.0,Maybe,Low cost (fees),Financial
+SYN_138,Synthetic_Augmented,Male,Science,5.0,4.67,Sylhet,Yes,CSE,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Location,Location
+SYN_175,Synthetic_Augmented,Male,Science,4.99,4.97,Sylhet,Yes,CSE,5.0,5.0,3.0,2.0,1.0,5.0,1.0,1.0,3.0,2.0,No,Other,Other
+REAL_017,Original_Survey,Male,Science,4.28,4.5,Sylhet,Yes,English,5.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_099,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,5.0,3.0,4.0,4.0,4.0,1.0,4.0,5.0,Yes,Location,Location
+SYN_022,Synthetic_Augmented,Male,Science,3.97,4.98,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,3.0,4.0,4.0,4.0,4.0,4.0,Yes,Good environment,Campus_Environment
+SYN_126,Synthetic_Augmented,Female,Science,5.0,4.88,Sylhet,Yes,CSE,5.0,3.0,5.0,4.0,4.0,4.0,5.0,5.0,4.0,4.0,Maybe,Location,Location
+REAL_039,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,4.0,4.0,3.0,3.0,4.0,4.0,5.0,3.0,3.0,Maybe,Friends influence,Social_Influence
+SYN_085,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,4.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_178,Synthetic_Augmented,Male,Science,4.72,,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,3.0,3.0,5.0,5.0,5.0,4.0,Maybe,Other,Other
+SYN_191,Synthetic_Augmented,Female,Science,4.9,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5.0,1.0,1.0,No,Friends influence,Social_Influence
+SYN_072,Synthetic_Augmented,Female,Science,5.0,4.71,Sylhet,Yes,CSE,4.0,5.0,4.0,3.0,3.0,4.0,3.0,5.0,5.0,4.0,Yes,Low cost (fees),Financial
+SYN_089,Synthetic_Augmented,Female,Science,5.0,4.93,Sylhet,Yes,CSE,5.0,5.0,4.0,3.0,2.0,4.0,4.0,5.0,5.0,4.0,Yes,Low cost (fees),Financial
+SYN_019,Synthetic_Augmented,Male,Science,4.09,4.5,Sylhet,Yes,English,5.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_170,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,2.0,1.0,2.0,1.0,2.0,1.0,5.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_107,Synthetic_Augmented,Female,Science,4.86,4.95,Sylhet,Yes,CSE,3.0,1.0,4.0,3.0,4.0,4.0,4.0,4.0,3.0,3.0,Yes,Location,Location
+SYN_121,Synthetic_Augmented,Male,Science,5.0,4.8,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,1.0,Yes,Location,Location
+SYN_182,Synthetic_Augmented,Male,Science,4.38,4.7,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,5.0,5.0,Maybe,Other,Other
+SYN_186,Synthetic_Augmented,Female,Arts,,,Sylhet,Yes,CSE,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Maybe,Other,Other
+SYN_109,Synthetic_Augmented,Female,Science,5.0,4.92,Sylhet,Yes,CSE,5.0,4.0,5.0,4.0,5.0,4.0,4.0,4.0,5.0,4.0,Maybe,Location,Location
+SYN_070,Synthetic_Augmented,Male,Science,4.92,5.0,Sylhet,Yes,Law & Justice,2.0,2.0,2.0,2.0,4.0,5.0,3.0,3.0,1.0,1.0,Yes,Low cost (fees),Financial
+SYN_037,Synthetic_Augmented,Female,Arts,3.79,3.91,Sylhet,Yes,BBA,1.0,5.0,5.0,1.0,4.0,1.0,2.0,1.0,4.0,1.0,No,Good environment,Campus_Environment
+SYN_078,Synthetic_Augmented,Female,Science,4.76,4.82,Sylhet,Yes,CSE,2.0,3.0,4.0,3.0,3.0,3.0,3.0,3.0,4.0,3.0,Maybe,Low cost (fees),Financial
+SYN_120,Synthetic_Augmented,Male,Science,4.91,4.96,Sylhet,Yes,CSE,1.0,1.0,2.0,1.0,1.0,2.0,1.0,2.0,2.0,1.0,Yes,Location,Location
+SYN_198,Synthetic_Augmented,Male,Science,4.9,4.93,Sylhet,Yes,CSE,3.0,4.0,4.0,3.0,3.0,4.0,4.0,5.0,3.0,2.0,Maybe,Friends influence,Social_Influence
+SYN_062,Synthetic_Augmented,Female,Science,4.91,4.94,Sylhet,Yes,CSE,4.0,5.0,3.0,2.0,2.0,2.0,4.0,4.0,4.0,1.0,Maybe,Low cost (fees),Financial
+SYN_125,Synthetic_Augmented,Male,Science,5.0,4.89,Sylhet,Yes,CSE,3.0,1.0,2.0,1.0,1.0,5.0,4.0,1.0,1.0,1.0,No,Location,Location
+SYN_187,Synthetic_Augmented,Female,Science,5.0,4.97,Sylhet,Yes,Data Science,3.0,4.0,5.0,2.0,3.0,4.0,1.0,2.0,4.0,2.0,Maybe,Other,Other
+SYN_026,Synthetic_Augmented,Female,Arts,4.5,5.0,Sylhet,Yes,English,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_111,Synthetic_Augmented,Male,Science,4.91,4.91,Sylhet,Yes,CSE,2.0,2.0,4.0,4.0,3.0,3.0,5.0,4.0,3.0,3.0,Yes,Location,Location
+SYN_068,Synthetic_Augmented,Female,Science,4.87,5.0,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,3.0,3.0,2.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_028,Synthetic_Augmented,Female,Science,4.4,4.79,Sylhet,Yes,CSE,2.0,4.0,5.0,3.0,5.0,2.0,4.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+SYN_190,Synthetic_Augmented,Female,Science,4.9,4.85,Sylhet,Yes,CSE,1.0,2.0,1.0,1.0,1.0,1.0,1.0,5.0,1.0,1.0,No,Friends influence,Social_Influence
+SYN_035,Synthetic_Augmented,Female,Arts,4.62,4.87,Sylhet,Yes,English,5.0,5.0,5.0,5.0,5.0,5.0,5.0,4.0,5.0,5.0,Yes,Good environment,Campus_Environment
+REAL_030,Original_Survey,Female,Arts,3.67,3.83,Sylhet,Yes,BBA,1.0,5.0,5.0,1.0,5.0,1.0,1.0,1.0,5.0,1.0,No,Good environment,Campus_Environment
+SYN_079,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,4.0,4.0,3.0,2.0,2.0,2.0,4.0,4.0,4.0,1.0,Maybe,Low cost (fees),Financial
+SYN_032,Synthetic_Augmented,Female,Science,4.89,,Sylhet,Yes,Software Engineering,5.0,5.0,4.0,3.0,5.0,4.0,5.0,5.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_039,Synthetic_Augmented,Male,Science,4.27,4.45,Sylhet,Yes,English,5.0,2.0,5.0,4.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+REAL_006,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,2.0,1.0,2.0,2.0,4.0,4.0,3.0,3.0,4.0,4.0,Yes,Easy exam system,Academic_Quality
+SYN_009,Synthetic_Augmented,Female,Science,4.84,5.0,Sylhet,Yes,Data Science,5.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Easy exam system,Academic_Quality
+SYN_139,Synthetic_Augmented,Female,Science,4.84,4.83,Sylhet,Yes,CSE,2.0,5.0,4.0,5.0,4.0,5.0,2.0,2.0,2.0,2.0,Yes,Location,Location
+SYN_184,Synthetic_Augmented,Female,Science,4.91,5.0,Sylhet,Yes,Data Science,4.0,4.0,4.0,3.0,3.0,4.0,2.0,2.0,4.0,2.0,Maybe,Other,Other
+SYN_123,Synthetic_Augmented,Female,Science,4.85,4.77,Sylhet,Yes,CSE,2.0,4.0,4.0,4.0,4.0,5.0,2.0,2.0,2.0,2.0,Yes,Location,Location
+SYN_018,Synthetic_Augmented,Male,Science,4.41,4.62,Sylhet,Yes,English,4.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_093,Synthetic_Augmented,Female,Science,4.94,5.0,Sylhet,Yes,CSE,4.0,3.0,2.0,2.0,2.0,2.0,4.0,4.0,4.0,1.0,Maybe,Low cost (fees),Financial
+SYN_077,Synthetic_Augmented,Male,Science,4.98,4.86,Sylhet,Yes,BBA,3.0,1.0,2.0,1.0,1.0,1.0,2.0,4.0,1.0,1.0,No,Low cost (fees),Financial
+SYN_166,Synthetic_Augmented,Female,Science,4.56,,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,3.0,3.0,4.0,5.0,4.0,4.0,Maybe,Other,Other
+SYN_101,Synthetic_Augmented,Female,Science,5.0,4.99,Sylhet,Yes,CSE,3.0,3.0,5.0,3.0,4.0,4.0,4.0,1.0,3.0,4.0,Yes,Location,Location
+REAL_032,Original_Survey,Female,Arts,4.6,5.0,Sylhet,Yes,English,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+REAL_013,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,1.0,1.0,1.0,1.0,5.0,4.0,1.0,1.0,1.0,No,Location,Location
+REAL_036,Original_Survey,Female,Arts,,,Sylhet,Yes,CSE,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Maybe,Other,Other
+REAL_029,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,Data Science,5.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Easy exam system,Academic_Quality
+REAL_043,Original_Survey,Male,Science,4.5,,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,3.0,3.0,5.0,5.0,5.0,4.0,Maybe,Other,Other
+SYN_171,Synthetic_Augmented,Male,Science,4.92,4.95,Sylhet,Yes,CSE,2.0,2.0,3.0,2.0,2.0,3.0,4.0,1.0,1.0,1.0,No,Other,Other
+REAL_023,Original_Survey,Male,Science,4.89,4.71,Sylhet,Yes,CSE,2.0,2.0,1.0,1.0,3.0,3.0,3.0,3.0,4.0,1.0,Maybe,Other,Other
+SYN_046,Synthetic_Augmented,Female,Science,,4.86,Sylhet,Yes,Software Engineering,4.0,3.0,4.0,5.0,3.0,5.0,5.0,4.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_165,Synthetic_Augmented,Female,Arts,,,Sylhet,Yes,CSE,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Maybe,Other,Other
+SYN_054,Synthetic_Augmented,Female,Science,4.99,5.0,Sylhet,Yes,CSE,5.0,5.0,4.0,3.0,3.0,4.0,4.0,5.0,5.0,4.0,Yes,Low cost (fees),Financial
+SYN_004,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,2.0,1.0,2.0,2.0,3.0,3.0,3.0,3.0,4.0,4.0,Yes,Easy exam system,Academic_Quality
+SYN_048,Synthetic_Augmented,Female,Science,4.87,5.0,Sylhet,Yes,CSE,4.0,2.0,4.0,4.0,3.0,4.0,4.0,2.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_096,Synthetic_Augmented,Male,Science,4.67,5.0,Sylhet,Yes,CSE,5.0,5.0,4.0,5.0,4.0,4.0,3.0,5.0,5.0,3.0,Maybe,Low cost (fees),Financial
+SYN_152,Synthetic_Augmented,Female,Arts,4.65,4.82,Other,Yes,English,5.0,4.0,2.0,3.0,2.0,1.0,2.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_029,Synthetic_Augmented,Female,Science,4.53,4.83,Sylhet,Yes,CSE,3.0,4.0,5.0,3.0,5.0,3.0,4.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+REAL_042,Original_Survey,Female,Arts,4.6,4.8,Other,Yes,English,5.0,4.0,2.0,3.0,1.0,1.0,2.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_066,Synthetic_Augmented,Female,Science,4.97,4.83,Sylhet,Yes,CSE,4.0,5.0,4.0,3.0,3.0,4.0,4.0,5.0,5.0,4.0,Yes,Low cost (fees),Financial
+SYN_105,Synthetic_Augmented,Female,Science,5.0,5.0,Other,Yes,CSE,3.0,2.0,4.0,4.0,4.0,5.0,5.0,4.0,3.0,3.0,Yes,Location,Location
+SYN_031,Synthetic_Augmented,Female,Science,5.0,,Sylhet,Yes,Software Engineering,3.0,5.0,4.0,3.0,5.0,4.0,5.0,5.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_100,Synthetic_Augmented,Male,Science,4.81,4.8,Sylhet,Yes,CSE,3.0,1.0,1.0,1.0,1.0,5.0,4.0,2.0,1.0,1.0,No,Location,Location
+REAL_027,Original_Survey,Male,Science,4.56,4.56,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,3.0,Yes,Friendly faculty,Academic_Quality
+SYN_194,Synthetic_Augmented,Female,Science,5.0,4.88,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5.0,2.0,1.0,No,Friends influence,Social_Influence
+SYN_117,Synthetic_Augmented,Female,Science,5.0,4.59,Sylhet,Yes,CSE,2.0,4.0,4.0,4.0,4.0,4.0,2.0,2.0,2.0,2.0,Yes,Location,Location
+SYN_196,Synthetic_Augmented,Male,Science,4.98,4.82,Sylhet,Yes,CSE,3.0,4.0,4.0,3.0,3.0,5.0,5.0,5.0,3.0,2.0,Maybe,Friends influence,Social_Influence
+SYN_090,Synthetic_Augmented,Female,Science,4.79,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,3.0,4.0,3.0,4.0,4.0,3.0,1.0,Yes,Low cost (fees),Financial
+REAL_001,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,3.0,4.0,4.0,5.0,4.0,3.0,Yes,Low cost (fees),Financial
+REAL_003,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,4.0,4.0,3.0,2.0,2.0,2.0,4.0,4.0,4.0,1.0,Maybe,Low cost (fees),Financial
+SYN_030,Synthetic_Augmented,Female,Science,,5.0,Sylhet,Yes,Software Engineering,4.0,3.0,4.0,5.0,4.0,5.0,5.0,4.0,4.0,4.0,Yes,Good environment,Campus_Environment
+REAL_047,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,5.0,3.0,4.0,4.0,4.0,1.0,4.0,4.0,Yes,Location,Location
+SYN_053,Synthetic_Augmented,Female,Science,4.89,4.86,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,3.0,4.0,4.0,5.0,4.0,4.0,Yes,Low cost (fees),Financial
+SYN_080,Synthetic_Augmented,Female,Science,4.91,5.0,Sylhet,Yes,CSE,3.0,3.0,4.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_103,Synthetic_Augmented,Female,Science,4.22,4.88,Sylhet,Yes,CSE,3.0,3.0,3.0,2.0,3.0,4.0,3.0,3.0,4.0,3.0,No,Location,Location
+SYN_201,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,Software Engineering,5.0,5.0,3.0,5.0,4.0,4.0,2.0,5.0,2.0,2.0,Yes,Friends influence,Social_Influence
+SYN_043,Synthetic_Augmented,Male,Science,4.25,4.56,Sylhet,Yes,English,5.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_038,Synthetic_Augmented,Male,Science,4.49,4.38,Sylhet,Yes,English,5.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_128,Synthetic_Augmented,Male,Science,5.0,4.82,Sylhet,Yes,CSE,3.0,4.0,3.0,2.0,3.0,5.0,3.0,5.0,5.0,3.0,Yes,Location,Location
+SYN_148,Synthetic_Augmented,Female,Science,4.9,5.0,Sylhet,Yes,CSE,2.0,1.0,3.0,1.0,2.0,1.0,5.0,1.0,1.0,1.0,Maybe,Other,Other
+SYN_051,Synthetic_Augmented,Male,Science,4.21,4.56,Sylhet,Yes,English,5.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+REAL_037,Original_Survey,Male,Science,5.0,5.0,Sylhet,Yes,CSE,2.0,3.0,2.0,2.0,3.0,5.0,3.0,3.0,4.0,3.0,Maybe,Location,Location
+SYN_014,Synthetic_Augmented,Female,Science,4.92,4.94,Sylhet,Yes,CSE,4.0,3.0,4.0,4.0,3.0,3.0,4.0,2.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_115,Synthetic_Augmented,Male,Science,5.0,4.97,Sylhet,Yes,CSE,2.0,3.0,2.0,2.0,3.0,5.0,3.0,3.0,4.0,3.0,Maybe,Location,Location
+SYN_092,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,4.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+REAL_012,Original_Survey,Male,Science,4.89,5.0,Sylhet,Yes,CSE,5.0,5.0,3.0,2.0,1.0,5.0,1.0,1.0,3.0,1.0,No,Other,Other
+SYN_197,Synthetic_Augmented,Female,Science,4.93,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5.0,1.0,1.0,No,Friends influence,Social_Influence
+SYN_151,Synthetic_Augmented,Female,Science,4.77,5.0,Sylhet,Yes,CSE,1.0,1.0,3.0,1.0,2.0,1.0,5.0,1.0,1.0,1.0,Maybe,Other,Other
+REAL_028,Original_Survey,Female,Science,4.5,5.0,Sylhet,Yes,CSE,3.0,4.0,5.0,3.0,5.0,3.0,4.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+SYN_108,Synthetic_Augmented,Male,Science,4.83,4.77,Sylhet,Yes,CSE,5.0,3.0,5.0,4.0,4.0,4.0,5.0,5.0,5.0,5.0,Maybe,Location,Location
+REAL_005,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,4.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_075,Synthetic_Augmented,Female,Science,4.82,4.9,Sylhet,Yes,CSE,4.0,4.0,2.0,2.0,2.0,2.0,3.0,4.0,4.0,1.0,Maybe,Low cost (fees),Financial
+REAL_033,Original_Survey,Female,Arts,3.67,3.83,Sylhet,Yes,EEE,1.0,5.0,5.0,5.0,1.0,1.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_097,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,5.0,4.0,4.0,5.0,4.0,3.0,3.0,5.0,4.0,3.0,Maybe,Low cost (fees),Financial
+SYN_131,Synthetic_Augmented,Male,Science,5.0,4.86,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Location,Location
+SYN_091,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,4.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_015,Synthetic_Augmented,Female,Science,4.84,4.67,Sylhet,Yes,CSE,4.0,2.0,4.0,4.0,3.0,4.0,4.0,3.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_088,Synthetic_Augmented,Female,Science,4.97,5.0,Sylhet,Yes,CSE,5.0,5.0,4.0,3.0,3.0,4.0,4.0,5.0,5.0,3.0,Yes,Low cost (fees),Financial
+SYN_081,Synthetic_Augmented,Male,Arts,5.0,5.0,Sylhet,Yes,Law & Justice,2.0,2.0,1.0,2.0,4.0,5.0,3.0,4.0,1.0,2.0,Yes,Low cost (fees),Financial
+SYN_179,Synthetic_Augmented,Male,Science,4.51,4.19,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,4.0,3.0,3.0,3.0,4.0,3.0,Yes,Other,Other
+SYN_158,Synthetic_Augmented,Female,Science,4.71,4.11,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,4.0,3.0,4.0,3.0,4.0,3.0,Yes,Other,Other
+SYN_023,Synthetic_Augmented,Male,Science,4.28,4.52,Sylhet,Yes,English,5.0,2.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+SYN_145,Synthetic_Augmented,Female,Science,4.31,4.69,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,5.0,4.0,Maybe,Other,Other
+SYN_017,Synthetic_Augmented,Female,Science,4.46,4.82,Sylhet,Yes,CSE,3.0,4.0,5.0,4.0,5.0,3.0,4.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+REAL_045,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,3.0,4.0,4.0,4.0,4.0,3.0,1.0,Yes,Low cost (fees),Financial
+SYN_118,Synthetic_Augmented,Female,Commerce,4.74,4.85,Other,Yes,Law & Justice,3.0,4.0,1.0,4.0,1.0,2.0,2.0,4.0,4.0,3.0,No,Location,Location
+REAL_041,Original_Survey,Female,Commerce,4.75,4.78,Other,Yes,Law & Justice,3.0,4.0,2.0,4.0,1.0,2.0,2.0,4.0,4.0,3.0,No,Location,Location
+SYN_076,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_106,Synthetic_Augmented,Female,Science,4.94,5.0,Sylhet,Yes,CSE,3.0,3.0,5.0,3.0,3.0,4.0,4.0,1.0,4.0,4.0,Yes,Location,Location
+REAL_024,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,Data Science,3.0,4.0,4.0,3.0,3.0,4.0,1.0,2.0,4.0,2.0,Maybe,Other,Other
+SYN_164,Synthetic_Augmented,Male,Science,4.54,4.79,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,4.0,5.0,Maybe,Other,Other
+SYN_136,Synthetic_Augmented,Male,Science,3.96,4.12,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,3.0,4.0,4.0,4.0,2.0,1.0,Maybe,Location,Location
+SYN_034,Synthetic_Augmented,Female,Science,4.83,5.0,Sylhet,Yes,CSE,5.0,3.0,4.0,4.0,3.0,4.0,4.0,2.0,3.0,2.0,Yes,Good environment,Campus_Environment
+REAL_040,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,EEE,4.0,4.0,3.0,3.0,2.0,3.0,4.0,4.0,4.0,1.0,Yes,Other,Other
+SYN_162,Synthetic_Augmented,Female,Arts,4.69,4.77,Other,Yes,English,5.0,4.0,2.0,3.0,1.0,1.0,3.0,2.0,2.0,1.0,Maybe,Other,Other
+REAL_048,Original_Survey,Male,Science,4.28,4.92,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,3.0,4.0,3.0,3.0,4.0,3.0,No,Location,Location
+SYN_047,Synthetic_Augmented,Female,Arts,3.49,3.63,Sylhet,Yes,BBA,1.0,5.0,4.0,1.0,5.0,1.0,1.0,1.0,5.0,1.0,No,Good environment,Campus_Environment
+SYN_143,Synthetic_Augmented,Male,Science,4.96,4.75,Sylhet,Yes,CSE,2.0,4.0,4.0,5.0,4.0,4.0,2.0,2.0,2.0,2.0,Yes,Location,Location
+SYN_114,Synthetic_Augmented,Male,Science,4.9,4.94,Sylhet,Yes,CSE,3.0,3.0,2.0,2.0,3.0,5.0,3.0,3.0,4.0,3.0,Maybe,Location,Location
+REAL_044,Original_Survey,Male,Science,4.0,3.98,Sylhet,Yes,CSE,4.0,5.0,5.0,5.0,3.0,4.0,4.0,5.0,2.0,1.0,Maybe,Location,Location
+SYN_098,Synthetic_Augmented,Male,Science,4.76,4.95,Sylhet,Yes,CSE,2.0,3.0,3.0,3.0,3.0,5.0,3.0,3.0,4.0,3.0,Maybe,Location,Location
+SYN_135,Synthetic_Augmented,Female,Science,4.79,4.76,Sylhet,Yes,CSE,2.0,4.0,4.0,4.0,4.0,3.0,2.0,2.0,2.0,2.0,Yes,Location,Location
+REAL_004,Original_Survey,Male,Science,4.78,5.0,Sylhet,Yes,CSE,2.0,2.0,3.0,2.0,2.0,3.0,3.0,1.0,1.0,1.0,No,Other,Other
+SYN_058,Synthetic_Augmented,Male,Science,4.67,5.0,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,5.0,3.0,3.0,3.0,4.0,3.0,Maybe,Low cost (fees),Financial
+SYN_006,Synthetic_Augmented,Female,Science,4.87,5.0,Sylhet,Yes,Data Science,5.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Easy exam system,Academic_Quality
+SYN_086,Synthetic_Augmented,Male,Science,4.27,3.37,Dhaka,Yes,CSE,5.0,5.0,3.0,3.0,4.0,3.0,3.0,1.0,1.0,1.0,Yes,Low cost (fees),Financial
+SYN_180,Synthetic_Augmented,Female,Arts,4.78,4.9,Other,Yes,English,5.0,4.0,2.0,3.0,1.0,1.0,3.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_146,Synthetic_Augmented,Male,Science,4.6,4.73,Sylhet,Yes,CSE,2.0,2.0,3.0,2.0,2.0,3.0,3.0,1.0,1.0,1.0,No,Other,Other
+SYN_185,Synthetic_Augmented,Male,Science,4.45,,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,3.0,3.0,5.0,5.0,4.0,4.0,Maybe,Other,Other
+SYN_002,Synthetic_Augmented,Male,Science,4.97,4.86,Sylhet,Yes,CSE,2.0,1.0,2.0,3.0,3.0,4.0,3.0,3.0,4.0,4.0,Yes,Easy exam system,Academic_Quality
+SYN_116,Synthetic_Augmented,Female,Science,5.0,4.76,Sylhet,Yes,CSE,3.0,3.0,4.0,4.0,5.0,4.0,5.0,4.0,4.0,3.0,Yes,Location,Location
+SYN_033,Synthetic_Augmented,Female,Arts,3.79,3.77,Sylhet,Yes,EEE,1.0,5.0,5.0,5.0,1.0,1.0,4.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+REAL_035,Original_Survey,Male,Arts,5.0,5.0,Sylhet,Yes,Law & Justice,2.0,2.0,2.0,2.0,4.0,5.0,3.0,4.0,1.0,2.0,Yes,Low cost (fees),Financial
+SYN_159,Synthetic_Augmented,Male,Science,4.48,4.65,Sylhet,Yes,CSE,5.0,5.0,4.0,5.0,3.0,1.0,5.0,1.0,4.0,5.0,Maybe,Other,Other
+REAL_008,Original_Survey,Male,Science,5.0,4.88,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Yes,Location,Location
+SYN_124,Synthetic_Augmented,Female,Science,4.63,4.92,Sylhet,Yes,CSE,5.0,3.0,5.0,4.0,4.0,4.0,5.0,5.0,5.0,5.0,Maybe,Location,Location
+SYN_063,Synthetic_Augmented,Male,Science,4.95,4.85,Sylhet,Yes,CSE,2.0,1.0,1.0,3.0,4.0,3.0,4.0,4.0,3.0,1.0,Yes,Low cost (fees),Financial
+SYN_044,Synthetic_Augmented,Female,Science,4.97,4.83,Sylhet,Yes,CSE,4.0,3.0,4.0,4.0,3.0,4.0,4.0,3.0,4.0,4.0,Yes,Good environment,Campus_Environment
+SYN_036,Synthetic_Augmented,Female,Arts,3.65,3.77,Sylhet,Yes,EEE,1.0,5.0,5.0,5.0,1.0,1.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_176,Synthetic_Augmented,Female,Science,4.81,4.88,Sylhet,Yes,CSE,1.0,1.0,3.0,1.0,2.0,2.0,4.0,1.0,1.0,2.0,Maybe,Other,Other
+SYN_181,Synthetic_Augmented,Male,Science,4.93,4.89,Sylhet,Yes,CSE,5.0,5.0,3.0,2.0,1.0,5.0,1.0,1.0,3.0,1.0,No,Other,Other
+SYN_042,Synthetic_Augmented,Male,Science,4.22,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,4.0,4.0,4.0,3.0,4.0,4.0,Yes,Good environment,Campus_Environment
+REAL_009,Original_Survey,Male,Science,4.5,4.6,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,5.0,5.0,Maybe,Other,Other
+REAL_014,Original_Survey,Female,Science,4.89,5.0,Sylhet,Yes,CSE,5.0,3.0,5.0,4.0,4.0,4.0,5.0,5.0,5.0,5.0,Maybe,Location,Location
+SYN_012,Synthetic_Augmented,Male,Science,5.0,4.86,Sylhet,Yes,CSE,2.0,1.0,2.0,2.0,4.0,4.0,3.0,3.0,4.0,3.0,Yes,Easy exam system,Academic_Quality
+SYN_168,Synthetic_Augmented,Male,Science,4.67,4.67,Sylhet,Yes,CSE,2.0,3.0,3.0,2.0,2.0,3.0,4.0,2.0,1.0,2.0,No,Other,Other
+SYN_084,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,2.0,4.0,3.0,3.0,4.0,3.0,4.0,3.0,3.0,Maybe,Low cost (fees),Financial
+REAL_018,Original_Survey,Female,Science,4.89,4.8,Sylhet,Yes,CSE,2.0,4.0,4.0,4.0,4.0,4.0,2.0,2.0,2.0,2.0,Yes,Location,Location
+SYN_119,Synthetic_Augmented,Female,Science,4.89,4.83,Sylhet,Yes,CSE,5.0,3.0,5.0,5.0,5.0,4.0,5.0,5.0,5.0,5.0,Maybe,Location,Location
+SYN_025,Synthetic_Augmented,Female,Arts,4.53,5.0,Sylhet,Yes,English,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_173,Synthetic_Augmented,Male,Science,4.46,,Sylhet,Yes,CSE,4.0,4.0,5.0,5.0,3.0,3.0,5.0,5.0,5.0,4.0,Maybe,Other,Other
+SYN_087,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,1.0,2.0,1.0,3.0,4.0,4.0,3.0,4.0,3.0,1.0,Yes,Low cost (fees),Financial
+SYN_157,Synthetic_Augmented,Female,Science,4.92,4.98,Sylhet,Yes,CSE,1.0,1.0,3.0,1.0,2.0,1.0,5.0,1.0,2.0,2.0,Maybe,Other,Other
+SYN_183,Synthetic_Augmented,Female,Arts,4.44,4.81,Other,Yes,English,5.0,4.0,2.0,3.0,2.0,1.0,2.0,2.0,2.0,1.0,Maybe,Other,Other
+SYN_016,Synthetic_Augmented,Female,Arts,3.91,3.78,Sylhet,Yes,EEE,1.0,5.0,5.0,5.0,1.0,1.0,5.0,5.0,5.0,5.0,Yes,Good environment,Campus_Environment
+SYN_007,Synthetic_Augmented,Male,Science,4.49,4.42,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,5.0,4.0,4.0,4.0,4.0,2.0,Yes,Friendly faculty,Academic_Quality
+SYN_060,Synthetic_Augmented,Male,Science,4.56,4.8,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,5.0,4.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_003,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,2.0,1.0,2.0,2.0,4.0,5.0,3.0,3.0,4.0,3.0,Yes,Easy exam system,Academic_Quality
+SYN_192,Synthetic_Augmented,Male,Science,4.89,5.0,Sylhet,Yes,CSE,3.0,4.0,4.0,3.0,3.0,4.0,4.0,5.0,3.0,3.0,Maybe,Friends influence,Social_Influence
+SYN_127,Synthetic_Augmented,Male,Science,4.13,3.94,Sylhet,Yes,CSE,3.0,5.0,4.0,5.0,3.0,4.0,4.0,5.0,3.0,1.0,Maybe,Location,Location
+SYN_161,Synthetic_Augmented,Female,Science,4.91,4.9,Sylhet,Yes,Data Science,2.0,4.0,4.0,3.0,4.0,3.0,1.0,2.0,4.0,1.0,Maybe,Other,Other
+SYN_142,Synthetic_Augmented,Female,Science,4.94,5.0,Sylhet,Yes,CSE,3.0,3.0,5.0,3.0,4.0,4.0,5.0,1.0,4.0,4.0,Yes,Location,Location
+SYN_199,Synthetic_Augmented,Female,Science,5.0,4.94,Sylhet,Yes,Software Engineering,5.0,4.0,4.0,4.0,3.0,4.0,3.0,5.0,2.0,2.0,Yes,Friends influence,Social_Influence
+SYN_160,Synthetic_Augmented,Male,Science,4.72,4.34,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,4.0,5.0,Maybe,Other,Other
+SYN_174,Synthetic_Augmented,Female,Arts,4.49,4.71,Other,Yes,English,5.0,4.0,2.0,3.0,1.0,1.0,2.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_122,Synthetic_Augmented,Male,Science,4.25,4.94,Sylhet,Yes,CSE,3.0,3.0,2.0,3.0,3.0,3.0,3.0,3.0,4.0,4.0,No,Location,Location
+SYN_011,Synthetic_Augmented,Male,Science,4.52,4.32,Sylhet,Yes,CSE,3.0,3.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,3.0,Yes,Friendly faculty,Academic_Quality
+SYN_001,Synthetic_Augmented,Male,Science,4.97,5.0,Sylhet,Yes,CSE,2.0,1.0,2.0,2.0,5.0,4.0,3.0,3.0,5.0,4.0,Yes,Easy exam system,Academic_Quality
+SYN_041,Synthetic_Augmented,Female,Arts,4.53,4.87,Sylhet,Yes,CSE,3.0,5.0,5.0,3.0,5.0,2.0,3.0,5.0,5.0,4.0,Yes,Good environment,Campus_Environment
+REAL_022,Original_Survey,Male,Science,4.5,3.97,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,4.0,3.0,4.0,3.0,4.0,3.0,Yes,Other,Other
+SYN_010,Synthetic_Augmented,Male,Science,4.56,4.64,Sylhet,Yes,CSE,3.0,4.0,4.0,4.0,4.0,4.0,4.0,3.0,4.0,3.0,Yes,Friendly faculty,Academic_Quality
+SYN_156,Synthetic_Augmented,Male,Science,4.59,4.68,Sylhet,Yes,CSE,5.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,4.0,5.0,Maybe,Other,Other
+SYN_113,Synthetic_Augmented,Male,Science,4.18,3.99,Sylhet,Yes,CSE,4.0,5.0,5.0,5.0,2.0,4.0,4.0,5.0,2.0,1.0,Maybe,Location,Location
+SYN_195,Synthetic_Augmented,Female,Science,5.0,4.79,Sylhet,Yes,Software Engineering,5.0,5.0,4.0,4.0,3.0,4.0,3.0,5.0,2.0,1.0,Yes,Friends influence,Social_Influence
+SYN_140,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,3.0,5.0,3.0,4.0,4.0,5.0,4.0,3.0,3.0,Yes,Location,Location
+SYN_144,Synthetic_Augmented,Female,Arts,,,Sylhet,Yes,CSE,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Maybe,Other,Other
+SYN_082,Synthetic_Augmented,Male,Science,4.18,3.42,Dhaka,Yes,CSE,5.0,4.0,3.0,3.0,5.0,4.0,4.0,1.0,1.0,1.0,Yes,Low cost (fees),Financial
+REAL_038,Original_Survey,Male,Science,5.0,4.93,Sylhet,Yes,CSE,3.0,4.0,2.0,2.0,3.0,5.0,4.0,5.0,5.0,3.0,Yes,Location,Location
+SYN_110,Synthetic_Augmented,Male,Science,4.2,4.83,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,3.0,5.0,3.0,3.0,4.0,3.0,No,Location,Location
+SYN_188,Synthetic_Augmented,Male,Science,4.72,4.89,Sylhet,Yes,CSE,5.0,5.0,3.0,2.0,1.0,5.0,1.0,1.0,3.0,1.0,No,Other,Other
+REAL_002,Original_Survey,Female,Science,5.0,5.0,Sylhet,Yes,CSE,5.0,5.0,4.0,3.0,3.0,4.0,4.0,5.0,5.0,4.0,Yes,Low cost (fees),Financial
+SYN_005,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,1.0,2.0,2.0,4.0,4.0,3.0,4.0,4.0,4.0,Yes,Easy exam system,Academic_Quality
+SYN_102,Synthetic_Augmented,Female,Science,5.0,4.92,Sylhet,Yes,CSE,3.0,4.0,2.0,2.0,3.0,5.0,3.0,5.0,5.0,3.0,Yes,Location,Location
+SYN_083,Synthetic_Augmented,Female,Science,3.96,3.41,Dhaka,Yes,CSE,5.0,4.0,3.0,3.0,4.0,4.0,4.0,1.0,1.0,1.0,Yes,Low cost (fees),Financial
+SYN_104,Synthetic_Augmented,Male,Science,4.17,4.94,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,3.0,4.0,3.0,3.0,4.0,4.0,No,Location,Location
+SYN_056,Synthetic_Augmented,Male,Science,4.89,4.99,Sylhet,Yes,CSE,5.0,3.0,4.0,5.0,4.0,3.0,4.0,5.0,4.0,3.0,Maybe,Low cost (fees),Financial
+SYN_052,Synthetic_Augmented,Male,Science,4.88,4.96,Sylhet,Yes,CSE,3.0,1.0,3.0,1.0,2.0,1.0,2.0,2.0,1.0,1.0,No,Low cost (fees),Financial
+SYN_069,Synthetic_Augmented,Female,Science,4.95,5.0,Sylhet,Yes,CSE,5.0,5.0,4.0,3.0,2.0,4.0,4.0,5.0,4.0,3.0,Yes,Low cost (fees),Financial
+SYN_040,Synthetic_Augmented,Female,Science,,5.0,Sylhet,Yes,Software Engineering,4.0,3.0,4.0,5.0,4.0,5.0,5.0,4.0,4.0,5.0,Yes,Good environment,Campus_Environment
+SYN_155,Synthetic_Augmented,Male,Arts,4.55,4.81,Other,Yes,English,5.0,4.0,2.0,3.0,1.0,1.0,2.0,1.0,2.0,1.0,Maybe,Other,Other
+SYN_027,Synthetic_Augmented,Female,Science,5.0,5.0,Sylhet,Yes,CSE,4.0,3.0,4.0,4.0,3.0,5.0,4.0,2.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_167,Synthetic_Augmented,Male,Science,4.85,4.9,Sylhet,Yes,CSE,5.0,4.0,3.0,2.0,1.0,5.0,1.0,1.0,3.0,2.0,No,Other,Other
+SYN_163,Synthetic_Augmented,Female,Arts,4.46,4.75,Other,Yes,English,5.0,4.0,2.0,3.0,1.0,1.0,2.0,2.0,1.0,1.0,Maybe,Other,Other
+SYN_074,Synthetic_Augmented,Male,Science,4.44,4.85,Sylhet,Yes,CSE,3.0,3.0,3.0,3.0,5.0,3.0,3.0,3.0,3.0,3.0,Maybe,Low cost (fees),Financial
+SYN_202,Synthetic_Augmented,Male,Science,5.0,5.0,Sylhet,Yes,CSE,3.0,4.0,5.0,3.0,3.0,4.0,4.0,5.0,3.0,3.0,Maybe,Friends influence,Social_Influence
+REAL_021,Original_Survey,Male,Science,4.06,5.0,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,3.0,4.0,4.0,4.0,4.0,4.0,Yes,Good environment,Campus_Environment
+SYN_141,Synthetic_Augmented,Male,Science,5.0,4.98,Sylhet,Yes,CSE,2.0,3.0,2.0,2.0,3.0,5.0,3.0,3.0,4.0,4.0,Maybe,Location,Location
+SYN_024,Synthetic_Augmented,Male,Science,4.02,4.93,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,3.0,5.0,4.0,4.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_059,Synthetic_Augmented,Male,Science,4.96,5.0,Sylhet,Yes,CSE,3.0,1.0,3.0,1.0,1.0,1.0,2.0,4.0,1.0,1.0,No,Low cost (fees),Financial
+REAL_015,Original_Survey,Female,Science,4.92,5.0,Sylhet,Yes,CSE,4.0,3.0,4.0,4.0,3.0,4.0,4.0,2.0,4.0,3.0,Yes,Good environment,Campus_Environment
+SYN_045,Synthetic_Augmented,Male,Science,4.17,4.93,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,3.0,5.0,4.0,4.0,4.0,4.0,Yes,Good environment,Campus_Environment
+SYN_132,Synthetic_Augmented,Male,Science,5.0,4.96,Sylhet,Yes,CSE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,2.0,1.0,Yes,Location,Location
+SYN_055,Synthetic_Augmented,Female,Science,4.94,4.83,Sylhet,Yes,CSE,5.0,5.0,4.0,3.0,3.0,4.0,4.0,5.0,5.0,4.0,Yes,Low cost (fees),Financial

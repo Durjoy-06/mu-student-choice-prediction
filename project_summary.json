@@ -1,0 +1,46 @@
+{
+  "original_records": 48,
+  "synthetic_records": 202,
+  "final_records": 250,
+  "feature_count": 17,
+  "target": "Choice_Category",
+  "category_distribution": {
+    "Financial": 57,
+    "Location": 57,
+    "Other": 57,
+    "Campus_Environment": 47,
+    "Academic_Quality": 16,
+    "Social_Influence": 16
+  },
+  "best_model": "Random Forest",
+  "model_results": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.94,
+      "Precision_Weighted": 0.9416,
+      "Recall_Weighted": 0.94,
+      "F1_Weighted": 0.94
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.78,
+      "Precision_Weighted": 0.813,
+      "Recall_Weighted": 0.78,
+      "F1_Weighted": 0.7819
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.78,
+      "Precision_Weighted": 0.8002,
+      "Recall_Weighted": 0.78,
+      "F1_Weighted": 0.7674
+    },
+    {
+      "Model": "KNN",
+      "Accuracy": 0.72,
+      "Precision_Weighted": 0.7975,
+      "Recall_Weighted": 0.72,
+      "F1_Weighted": 0.7325
+    }
+  ]
+}
