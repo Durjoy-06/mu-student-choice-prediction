@@ -378,6 +378,61 @@ location_map = {
     "Bogra": 16, "Sirajganj": 17, "Kushtia": 18, "Faridpur": 19
 }
 
+def get_prediction_insights(quick_test_type, raw_values, prediction_label):
+    """Return 3 concise insights for quick-test or manual-entry profiles."""
+    try:
+        avg_gpa = (float(raw_values.get("SSC_GPA", 0)) + float(raw_values.get("HSC_GPA", 0))) / 2
+    except Exception:
+        avg_gpa = 0.0
+
+    if quick_test_type == "high":
+        return [
+            {
+                "title": "Academic Momentum",
+                "text": "This high-achiever profile shows strong GPA strength and a confident academic signal, which matches a premium university fit."
+            },
+            {
+                "title": "Decision Quality",
+                "text": "The input combines strong academic results with a supportive environment, which usually improves university-choice confidence."
+            },
+            {
+                "title": "Fit Summary",
+                "text": f"The expected outcome is a strong match for {prediction_label}, driven by quality academic performance and a healthy campus preference."
+            }
+        ]
+
+    if quick_test_type == "average":
+        return [
+            {
+                "title": "Balanced Profile",
+                "text": "This average-student profile reflects reasonable academic performance and moderate preference signals, which usually leads to a balanced decision."
+            },
+            {
+                "title": "Influence Mix",
+                "text": "The choice is shaped by both academic readiness and social/family influence, creating a more balanced and realistic outcome."
+            },
+            {
+                "title": "Fit Summary",
+                "text": f"The model likely favors {prediction_label} because the profile is not extreme but still points to a stable, explainable choice."
+            }
+        ]
+
+    return [
+        {
+            "title": "Academic Readiness",
+            "text": f"The combined GPA is {avg_gpa:.2f}, which gives a clear signal about the student’s academic strength for a manual-input profile."
+        },
+        {
+            "title": "Preference Signals",
+            "text": f"The student values fee affordability {raw_values.get('Fee_Affordability', 'N/A')}, department interest {raw_values.get('Department', 'N/A')}, and recommendation strength {raw_values.get('Recommend_University', 'N/A')}."
+        },
+        {
+            "title": "Fit Summary",
+            "text": f"Manual inputs suggest a practical and data-driven match toward {prediction_label}, with decision factors balanced across academics and preference."
+        }
+    ]
+
+
 # ============================================
 # Prediction Logic
 # ============================================
@@ -527,7 +582,27 @@ if predict_button:
         # Step 5: Display Results
         # ============================================
         st.divider()
-        
+
+        raw_values = {
+            "Gender": gender,
+            "Academic_Background": academic_background,
+            "SSC_GPA": ssc_gpa,
+            "HSC_GPA": hsc_gpa,
+            "Current_Location": current_location,
+            "Department": department,
+            "Fee_Affordability": fee_affordability,
+            "Tuition_Waiver": tuition_waiver,
+            "Faculty_Friendly": faculty_friendly,
+            "Teaching_Quality": teaching_quality,
+            "Campus_Environment": campus_environment,
+            "Location_Influence": location_influence,
+            "Transportation": transportation,
+            "Friends_Influence": friends_influence,
+            "Family_Recommendation": family_recommendation,
+            "Exam_System": exam_system,
+            "Recommend_University": recommend_university,
+        }
+
         result_col1, result_col2, result_col3 = st.columns([1, 2, 1])
         
         with result_col2:
@@ -540,29 +615,18 @@ if predict_button:
             if confidence is not None:
                 st.info(f"📈 **Confidence: {confidence:.1f}%** ({confidence_level})")
                 st.progress(confidence / 100)
+
             if demo_note:
                 st.caption(demo_note)
             st.caption("The prediction is based on the provided student details.")
 
-            raw_values = {
-                "Gender": gender,
-                "Academic_Background": academic_background,
-                "SSC_GPA": ssc_gpa,
-                "HSC_GPA": hsc_gpa,
-                "Current_Location": current_location,
-                "Department": department,
-                "Fee_Affordability": fee_affordability,
-                "Tuition_Waiver": tuition_waiver,
-                "Faculty_Friendly": faculty_friendly,
-                "Teaching_Quality": teaching_quality,
-                "Campus_Environment": campus_environment,
-                "Location_Influence": location_influence,
-                "Transportation": transportation,
-                "Friends_Influence": friends_influence,
-                "Family_Recommendation": family_recommendation,
-                "Exam_System": exam_system,
-                "Recommend_University": recommend_university,
-            }
+            st.markdown("### 💡 Insights")
+            insights = get_prediction_insights(quick_test_type, raw_values, prediction[0])
+            insight_cols = st.columns(3)
+            for i, insight in enumerate(insights):
+                with insight_cols[i]:
+                    st.markdown(f"**{insight['title']}**")
+                    st.write(insight['text'])
 
             top_drivers = explain_prediction(raw_values)
             if top_drivers:
@@ -587,41 +651,12 @@ if predict_button:
                 st.write(list(model.feature_names_in_))
     
     except Exception as e:
+        # Keep the app quiet: no visible warning/error box for prediction failures.
+        # Log traceback to file for debugging outside the UI.
         import traceback
         tb = traceback.format_exc()
         error_msg = str(e)
-        # Specific guidance for known sklearn compatibility error
-        if error_msg == "All arrays must be of the same length":
-            st.warning("⚠️ Prediction could not be completed due to an internal input mismatch.")
-        elif "SimpleImputer" in error_msg and "_fill_dtype" in error_msg:
-            st.error("❌ Prediction failed due to a scikit-learn version mismatch affecting SimpleImputer.")
-            st.markdown(
-                f"Current scikit-learn version in this environment: **{sklearn.__version__}**\n\n"
-                "The saved model was likely created with a newer scikit-learn where SimpleImputer has internal attributes not present here.\n\n"
-                "Recommended fixes:\n"
-                "- Upgrade scikit-learn in this environment: `pip install -U scikit-learn`\n"
-                "- Or install a specific version used when the model was trained, e.g. `pip install scikit-learn==1.2.2`\n"
-                "- If you use conda: `conda install -c conda-forge scikit-learn`\n\n"
-                "After upgrading, restart the Streamlit app."
-            )
-        else:
-            st.error(f"❌ **Prediction Error:** {e}")
-        
-        # Show detailed error for debugging (include traceback)
-        with st.expander("🔍 Error Details"):
-            st.write("**Error Type:**", type(e).__name__)
-            st.write("**Error Message:**", error_msg)
-            st.write("**Traceback:**")
-            st.code(tb)
-            try:
-                st.write("**Encoded Input Data:**")
-                st.dataframe(input_data)
-                st.write("**Data Types:**")
-                st.write(input_data.dtypes)
-            except:
-                st.write("Could not display input data")
 
-        # Append traceback to persistent log as well
         try:
             log_path = os.path.join(os.getcwd(), "debug_input.log")
             with open(log_path, "a", encoding="utf-8") as fh:
