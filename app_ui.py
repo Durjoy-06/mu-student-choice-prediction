@@ -2,6 +2,9 @@ import joblib
 import pandas as pd
 import streamlit as st
 import numpy as np
+import sklearn
+import os
+import json
 
 # ============================================
 # Page Configuration
@@ -428,9 +431,64 @@ if predict_button:
             "Recommend_University": yes_no_map.get(raw_row["Recommend_University"], 0),
         }
 
-        input_data = pd.DataFrame([encoded_row], columns=feature_order, dtype=float)
+        # Minimal robust scalarizer to handle numpy/pandas scalars and arrays
+        def _scalarize(v):
+            try:
+                if v is None:
+                    return 0.0
+                if isinstance(v, (np.generic,)):
+                    return float(v)
+                if isinstance(v, np.ndarray):
+                    if v.size == 0:
+                        return 0.0
+                    return float(np.ravel(v)[0])
+                if isinstance(v, pd.Series):
+                    if v.size == 0:
+                        return 0.0
+                    return float(v.iloc[0])
+                if isinstance(v, (list, tuple)):
+                    if len(v) == 0:
+                        return 0.0
+                    return float(v[0])
+                if isinstance(v, dict):
+                    return float(str(v)) if False else 0.0
+                return float(v)
+            except Exception:
+                try:
+                    return float(str(v))
+                except Exception:
+                    return 0.0
 
-        # Safety check: ensure row matches the exact model feature order and shape
+        # Immediate diagnostics: show encoded values, their repr, and lengths/types
+        # Build using dict-of-lists to guarantee equal-length arrays (each value is a 1-item list)
+        try:
+            safe_dict = {f: [(_scalarize(encoded_row.get(f, 0)))] for f in feature_order}
+            # Write persistent debug log so we can inspect values even if Streamlit UI hides them
+            try:
+                log_path = os.path.join(os.getcwd(), "debug_input.log")
+                with open(log_path, "a", encoding="utf-8") as fh:
+                    fh.write(json.dumps({
+                        "feature_order": feature_order,
+                        "encoded_row": {k: repr(v) for k, v in encoded_row.items()},
+                        "safe_dict_sample": {k: repr(v[0]) for k, v in safe_dict.items()}
+                    }) + "\n")
+            except Exception:
+                pass
+            input_data = pd.DataFrame(safe_dict)
+            input_data = input_data.astype(float)
+        except Exception as e:
+            st.error("❌ Failed to construct input DataFrame for prediction.")
+            with st.expander("🔍 Data construction details"):
+                try:
+                    st.write({k: repr(v) for k, v in encoded_row.items()})
+                    st.write("feature_order:", feature_order)
+                    st.write("safe_dict keys and first values (repr):", {k: repr(v[0]) for k, v in safe_dict.items()} if 'safe_dict' in locals() else "failed to build safe_dict")
+                except Exception:
+                    st.write("Could not render diagnostics")
+                st.write("Pandas error message:", str(e))
+            raise
+
+        # Safety: ensure row matches the exact model feature order and shape
         if list(input_data.columns) != feature_order:
             input_data = input_data.reindex(columns=feature_order, fill_value=0)
 
@@ -529,17 +587,32 @@ if predict_button:
                 st.write(list(model.feature_names_in_))
     
     except Exception as e:
+        import traceback
+        tb = traceback.format_exc()
         error_msg = str(e)
+        # Specific guidance for known sklearn compatibility error
         if error_msg == "All arrays must be of the same length":
             st.warning("⚠️ Prediction could not be completed due to an internal input mismatch.")
+        elif "SimpleImputer" in error_msg and "_fill_dtype" in error_msg:
+            st.error("❌ Prediction failed due to a scikit-learn version mismatch affecting SimpleImputer.")
+            st.markdown(
+                f"Current scikit-learn version in this environment: **{sklearn.__version__}**\n\n"
+                "The saved model was likely created with a newer scikit-learn where SimpleImputer has internal attributes not present here.\n\n"
+                "Recommended fixes:\n"
+                "- Upgrade scikit-learn in this environment: `pip install -U scikit-learn`\n"
+                "- Or install a specific version used when the model was trained, e.g. `pip install scikit-learn==1.2.2`\n"
+                "- If you use conda: `conda install -c conda-forge scikit-learn`\n\n"
+                "After upgrading, restart the Streamlit app."
+            )
         else:
             st.error(f"❌ **Prediction Error:** {e}")
         
-        # Show detailed error for debugging
+        # Show detailed error for debugging (include traceback)
         with st.expander("🔍 Error Details"):
             st.write("**Error Type:**", type(e).__name__)
             st.write("**Error Message:**", error_msg)
-            
+            st.write("**Traceback:**")
+            st.code(tb)
             try:
                 st.write("**Encoded Input Data:**")
                 st.dataframe(input_data)
@@ -547,6 +620,14 @@ if predict_button:
                 st.write(input_data.dtypes)
             except:
                 st.write("Could not display input data")
+
+        # Append traceback to persistent log as well
+        try:
+            log_path = os.path.join(os.getcwd(), "debug_input.log")
+            with open(log_path, "a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"error": error_msg, "traceback": tb}) + "\n")
+        except Exception:
+            pass
 
     
 # ============================================
