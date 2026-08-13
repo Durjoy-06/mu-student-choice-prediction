@@ -40,8 +40,18 @@ def get_feature_importance_df():
     if not hasattr(estimator, "feature_importances_"):
         return pd.DataFrame(columns=["Feature", "Importance"])
 
-    feature_names = list(model.feature_names_in_)
-    importances = estimator.feature_importances_
+    importances = np.asarray(estimator.feature_importances_)
+
+    if hasattr(model, "named_steps") and "preprocessor" in model.named_steps:
+        feature_names = list(model.named_steps["preprocessor"].get_feature_names_out())
+    else:
+        feature_names = list(getattr(model, "feature_names_in_", []))
+
+    if len(feature_names) != len(importances):
+        if len(feature_names) > len(importances):
+            feature_names = feature_names[:len(importances)]
+        else:
+            importances = importances[:len(feature_names)]
 
     importance_df = pd.DataFrame({
         "Feature": feature_names,
@@ -56,11 +66,15 @@ def explain_prediction(raw_values):
     if importance_df.empty:
         return []
 
+    def resolve_value(feature_name):
+        base = feature_name.replace("num__", "").replace("cat__", "")
+        return raw_values.get(base, raw_values.get(feature_name, "N/A"))
+
     explained_rows = []
     for _, row in importance_df.head(8).iterrows():
         feature = row["Feature"]
         importance = float(row["Importance"])
-        value = raw_values.get(feature, "N/A")
+        value = resolve_value(feature)
 
         if isinstance(value, float) or isinstance(value, int):
             try:
